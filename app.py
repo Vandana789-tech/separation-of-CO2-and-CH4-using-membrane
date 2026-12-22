@@ -66,8 +66,8 @@ if st.button("Calculate Membrane Area"):
         st.error("CO2 and CH4 concentrations must add up to 100%.")
     elif pressure <= permeate_pressure:
         st.error("Feed pressure must exceed permeate pressure.")
-    elif permeate_co2 <= 0:
-        st.error("Permeate CO2 concentration must be positive.")
+    # elif permeate_co2 <= 0:
+    #     st.error("Permeate CO2 concentration must be positive.")
     else:
 
         # Unit conversion
