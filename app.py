@@ -38,12 +38,7 @@ co2_perm = st.number_input(
     format="%.3e"
 )
 
-ch4_perm = st.number_input(
-    "CH4 permeability (mol m / m2 s Pa)",
-    min_value=0.0,
-    value=1e-14,
-    format="%.3e"
-)
+
 
 thickness = st.number_input(
     "Membrane thickness (m)",
