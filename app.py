@@ -53,11 +53,6 @@ permeate_pressure = st.number_input(
     min_value=0.001, value=1.0
 )
 
-permeate_co2 = st.number_input(
-    "Permeate CO2 concentration (%)",
-    min_value=0.0, max_value=100.0,
-    value=80.0
-)
 
 recovery = st.number_input(
     "Desired CO2 recovery (%)",
