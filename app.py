@@ -95,9 +95,9 @@ if st.button("Calculate Membrane Area"):
         p_ch4_feed = y_ch4 * P_feed
 
         # Permeate partial pressures
-        p_co2_perm = (
-            permeate_co2 / 100
-        ) * P_perm
+        # p_co2_perm = (
+        #     permeate_co2 / 100
+        # ) * P_perm
 
         # CO2 pressure difference
         delta_p_co2 = p_co2_feed - p_co2_perm
