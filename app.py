@@ -129,9 +129,9 @@ if st.button("Calculate Membrane Area"):
 
             delta_p_ch4 = p_ch4_feed - p_ch4_perm
 
-            flux_ch4 = (
-                ch4_perm / thickness
-            ) * delta_p_ch4
+            # flux_ch4 = (
+            #     ch4_perm / thickness
+            # ) * delta_p_ch4
 
             st.success("Calculation completed!")
 
@@ -163,9 +163,9 @@ if st.button("Calculate Membrane Area"):
                 f"CO2 flux: {flux_co2:.6e} mol/m2/s"
             )
 
-            st.write(
-                f"CH4 flux: {flux_ch4:.6e} mol/m2/s"
-            )
+            # st.write(
+            #     f"CH4 flux: {flux_ch4:.6e} mol/m2/s"
+            # )
 
             st.metric(
                 "Required membrane area",
