@@ -100,7 +100,7 @@ if st.button("Calculate Membrane Area"):
         # ) * P_perm
 
         # CO2 pressure difference
-        delta_p_co2 = p_co2_feed - p_co2_perm
+        delta_p_co2 = p_co2_feed
 
         if delta_p_co2 <= 0:
             st.error("CO2 driving force is not positive.")
